@@ -1,0 +1,110 @@
+{
+  "title": "تجربة reel-maker",
+  "size": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "music": {
+    "auto": true,
+    "bpm": 120,
+    "volume": 0.28
+  },
+  "scenes": [
+    {
+      "name": "demo1",
+      "source": "images/demo1.png",
+      "duration": 2.6,
+      "move": "zoom_in",
+      "flash": false,
+      "sfx": "whoosh",
+      "captions": [
+        {
+          "text": "البداية",
+          "start": 0.15,
+          "end": 2.45,
+          "style": "outline",
+          "size": 92,
+          "y": 0.3,
+          "rotate": -6
+        }
+      ]
+    },
+    {
+      "name": "demo2",
+      "source": "images/demo2.png",
+      "duration": 2.6,
+      "move": "pan_right",
+      "flash": false,
+      "sfx": "whoosh",
+      "captions": [
+        {
+          "text": "شدّ",
+          "start": 0.15,
+          "end": 2.45,
+          "style": "banner",
+          "size": 92,
+          "y": 0.28,
+          "rotate": 5
+        }
+      ]
+    },
+    {
+      "name": "demo3",
+      "source": "images/demo3.png",
+      "duration": 1.5,
+      "move": "punch_in",
+      "flash": true,
+      "sfx": "boom",
+      "captions": [
+        {
+          "text": "بوووم",
+          "start": 0.15,
+          "end": 1.35,
+          "style": "burst",
+          "size": 120,
+          "y": 0.38,
+          "rotate": -6
+        }
+      ]
+    },
+    {
+      "name": "demo4",
+      "source": "images/demo4.png",
+      "duration": 2.4,
+      "move": "shake",
+      "flash": false,
+      "sfx": "thud",
+      "captions": [
+        {
+          "text": "يا نهار",
+          "start": 0.15,
+          "end": 2.25,
+          "style": "burst",
+          "size": 118,
+          "y": 0.44,
+          "rotate": 5
+        }
+      ]
+    },
+    {
+      "name": "demo5",
+      "source": "images/demo5.png",
+      "duration": 2.2,
+      "move": "punch_out",
+      "flash": false,
+      "sfx": "cluck",
+      "captions": [
+        {
+          "text": "آخر لفة",
+          "start": 0.15,
+          "end": 2.05,
+          "style": "banner",
+          "size": 92,
+          "y": 0.34,
+          "rotate": -6
+        }
+      ]
+    }
+  ]
+}

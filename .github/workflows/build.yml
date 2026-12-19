@@ -1,0 +1,47 @@
+name: build-video
+
+on:
+  workflow_dispatch:
+    inputs:
+      project:
+        description: "فولدر المشروع اللي فيه project.json"
+        default: "projects/reel"
+        required: false
+  push:
+    paths:
+      - "projects/**"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: تنصيب ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: تنصيب المكتبات
+        run: pip install -r requirements.txt
+
+      - name: بناء الفيديو
+        env:
+          P: ${{ inputs.project }}
+        run: |
+          PROJECT="${P:-projects/reel}"
+          if [ -f "$PROJECT/project.json" ]; then
+            python reel.py build "$PROJECT"
+          else
+            echo "مفيش مشروع في $PROJECT — هبني فيديو التجربة"
+            python reel.py demo
+          fi
+
+      - name: ارفع الفيديو
+        uses: actions/upload-artifact@v4
+        with:
+          name: video
+          path: "**/out/*.mp4"
+          if-no-files-found: error

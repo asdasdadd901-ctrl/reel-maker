@@ -1,0 +1,122 @@
+{
+  "title": "الفكرة هنا",
+  "size": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "photo": "portrait_test.png",
+  "idea": "الفكرة هنا، وضربة، وآخر لفة",
+  "music": {
+    "auto": true,
+    "bpm": 118,
+    "volume": 0.3
+  },
+  "scenes": [
+    {
+      "name": "open",
+      "source": "images/portrait_test.png",
+      "clip": "clips/01.mp4",
+      "duration": 2.6,
+      "move": "zoom_in",
+      "flash": false,
+      "captions": [
+        {
+          "text": "الفكرة هنا",
+          "start": 0.15,
+          "end": 2.45,
+          "style": "outline",
+          "color": "#FFFFFF",
+          "bg": "#111111",
+          "size": 92,
+          "y": 0.3,
+          "rotate": -6
+        }
+      ]
+    },
+    {
+      "name": "build",
+      "source": "images/portrait_test.png",
+      "clip": "clips/02.mp4",
+      "duration": 2.6,
+      "move": "pan_right",
+      "flash": false,
+      "captions": [
+        {
+          "text": "وضربة",
+          "start": 0.15,
+          "end": 2.45,
+          "style": "banner",
+          "color": "#FFFFFF",
+          "bg": "#111111",
+          "size": 92,
+          "y": 0.28,
+          "rotate": 5
+        }
+      ]
+    },
+    {
+      "name": "hit",
+      "source": "images/portrait_test.png",
+      "clip": "clips/03.mp4",
+      "duration": 1.5,
+      "move": "punch_in",
+      "flash": true,
+      "captions": [
+        {
+          "text": "وآخر لفة",
+          "start": 0.15,
+          "end": 1.35,
+          "style": "burst",
+          "color": "#FFD400",
+          "bg": "#E11D48",
+          "size": 118,
+          "y": 0.38,
+          "rotate": -6
+        }
+      ]
+    },
+    {
+      "name": "react",
+      "source": "images/portrait_test.png",
+      "clip": "clips/04.mp4",
+      "duration": 2.6,
+      "move": "shake",
+      "flash": false,
+      "captions": [
+        {
+          "text": "مش معقول",
+          "start": 0.15,
+          "end": 2.45,
+          "style": "burst",
+          "color": "#FFFFFF",
+          "bg": "#1D4ED8",
+          "size": 118,
+          "y": 0.44,
+          "rotate": 5
+        }
+      ]
+    },
+    {
+      "name": "twist",
+      "source": "images/portrait_test.png",
+      "clip": "clips/05.mp4",
+      "duration": 2.2,
+      "move": "punch_out",
+      "flash": false,
+      "captions": [
+        {
+          "text": "هووووب",
+          "start": 0.15,
+          "end": 2.05,
+          "style": "banner",
+          "color": "#FFD400",
+          "bg": "#111111",
+          "size": 92,
+          "y": 0.34,
+          "rotate": -6
+        }
+      ]
+    }
+  ]
+}
